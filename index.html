@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Logo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="logo-container">
+        <svg class="geometric-face-container" id="faceContainer" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"> 
+            <path d="M29.5995 25.3498H6.28491V21.6117H2.39951V6.65096H29.5995V25.3498ZM6.28491 21.6117H25.7141V10.3907H6.28491V21.6117Z" fill="#31353A"/> 
+            <path opacity="0.7" d="M2.40234 16.9961L6.28516 17.0039" stroke="white"/> 
+            <path opacity="0.7" d="M2.39844 19L6.28516 19.0039" stroke="white"/> 
+            <!-- 动态添加的眼睛路径 -->
+            <g class="eyes-container">
+                <path class="diamond-eye eye-left" d="M16.0004 15.9441L13.253 18.5884L10.5058 15.9441L13.253 13.2997L16.0004 15.9441Z" fill="rgba(49, 53, 58, 1)" transform-origin="center"/>
+                <path class="diamond-eye eye-right" d="M23.7714 15.9425L21.024 18.5868L18.2767 15.9425L21.024 13.2981L23.7714 15.9425Z" fill="rgba(49, 53, 58, 1)" transform-origin="center"/>
+            </g>
+        </svg>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
